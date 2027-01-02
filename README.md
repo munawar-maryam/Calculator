@@ -8,4 +8,4 @@ A dark-themed calculator with neon turquoise operator keys, built with plain HTM
 
 ## Run it
 
-Download `index.html` and open it in any browser. There is nothing to install.
+[Open it in your browser](https://munawar-maryam.github.io/Calculator/), or download `index.html` and open it in any browser. There is nothing to install.
